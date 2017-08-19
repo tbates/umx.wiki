@@ -1,9 +1,8 @@
 # Welcome to the umx wiki!
 
-There are tutorials (under-construction) for `umx` [here](http://tbates.github.io)
-
 **List of tips from [NEWS file](https://github.com/tbates/umx/blob/master/NEWS)**
 
+* Read `umx` tutorials [here](http://tbates.github.io) (under-construction)
 * Show small estimated paths with `umx_parameters(model, "below", .1)`.
 * `umx` can create simulated data. See `umx_make_MR_data` and `umx_make_TwinData`.
 * `umxAPA` automates many common publication table and reporting tasks.
